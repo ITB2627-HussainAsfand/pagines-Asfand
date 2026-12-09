@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lab ASIR · Portfolio</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-top">
+  <a class="logo" href="#lab" id="logo"></a>
+  <nav aria-label="Principal">
+    <a href="#lab" data-v="lab">Laboratorio</a><a href="#proyecto" data-v="proyecto">Proyectos</a><a href="#sobre-mi" data-v="sobre-mi">Sobre mí</a><a href="#conocimientos" data-v="conocimientos">Conocimientos</a><a href="#contacto" data-v="contacto">Contacto</a>
+  </nav>
+</header>
+
+<main>
+<!-- Subpágina 1: laboratorio (router 3D + cables + rack) -->
+<section id="lab" class="view">
+  <div class="intro">
+    <h1 id="name"></h1>
+    <p id="tagline"></p>
+    <div class="stats" id="stats"></div>
+  </div>
+  <div class="stage" id="stage">
+    <div class="router-wrap">
+      <div class="router" id="router">
+        <div class="face front" id="rfront"></div>
+        <div class="face back"></div><div class="face top"></div><div class="face bottom"></div>
+        <div class="face left"></div><div class="face right"></div>
+      </div>
+    </div>
+    <div class="rack" id="rack"></div>
+    <svg id="cables" aria-label="Cables Ethernet del router al rack"></svg>
+  </div>
+  <p class="hint">Haz clic en un cable (o en un equipo del rack) para abrir su página. Mueve el ratón para girar el router.</p>
+</section>
+
+<!-- Subpágina 2: índice de proyectos (cada uno tiene su propia página en Pagines/<id>/) -->
+<section id="proyecto" class="view sheet"><div id="projects"></div></section>
+
+<section id="sobre-mi" class="view sheet"><div id="about"></div></section>
+<section id="conocimientos" class="view sheet"><div id="skills"></div></section>
+<section id="contacto" class="view sheet"><div id="contact"></div></section>
+</main>
+<footer id="footer"></footer>
+
+<script src="js/projects.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
